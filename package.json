@@ -2,6 +2,14 @@
   "name": "nuban-predictor",
   "version": "1.0.0",
   "description": "Predicts Nigerian banks with a confidence score based on NUBAN account number.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saintheraldfaust/nuban-predictor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/saintheraldfaust/nuban-predictor/issues"
+  },
+  "homepage": "https://github.com/saintheraldfaust/nuban-predictor#readme",
   "main": "index.js",
   "scripts": {
     "test": "node test.js"

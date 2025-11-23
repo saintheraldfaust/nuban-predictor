@@ -1,6 +1,6 @@
 {
   "name": "nuban-predictor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Predicts Nigerian banks with a confidence score based on NUBAN account number.",
   "repository": {
     "type": "git",

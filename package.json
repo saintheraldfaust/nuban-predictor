@@ -1,0 +1,19 @@
+{
+  "name": "nuban-predictor",
+  "version": "1.0.0",
+  "description": "Predicts Nigerian banks with a confidence score based on NUBAN account number.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "nuban",
+    "nigeria",
+    "bank",
+    "validator",
+    "predictor",
+    "fintech"
+  ],
+  "author": "Kenneth Saint H. Faust",
+  "license": "ISC"
+}
